@@ -21,6 +21,10 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 2
+    ignore:
+      # @opentui/solid needs solid-js ^1; a solid-js 2 bump breaks it
+      - dependency-name: "solid-js"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-patch:
         patterns: ["*"]
